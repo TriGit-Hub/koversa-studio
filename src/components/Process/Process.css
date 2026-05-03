@@ -1,0 +1,131 @@
+.process {
+  padding: 120px 24px;
+}
+
+.process__inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.process__header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.process__eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.process__title {
+  font-size: clamp(36px, 4.5vw, 60px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  color: var(--white);
+}
+
+/* Timeline wrapper */
+.process__timeline {
+  position: relative;
+}
+
+.process__line {
+  position: absolute;
+  left: 15px;
+  top: 32px;
+  bottom: 32px;
+  width: 1px;
+  background: var(--gray-border);
+  overflow: hidden;
+}
+
+.process__line-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--blue), rgba(167, 139, 250, 0.6));
+  transform-origin: top;
+}
+
+.process__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Each step */
+.process__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.process__step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.02em;
+  box-shadow: 0 0 14px rgba(41, 151, 255, 0.3);
+}
+
+.process__step-card {
+  flex: 1;
+  background: var(--card-bg);
+  border: 1px solid var(--gray-border);
+  border-radius: 16px;
+  padding: 24px 28px;
+  transition: border-color 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.process__step-card:hover {
+  border-color: rgba(41, 151, 255, 0.25);
+}
+
+.process__step-icon {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.process__step-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.03em;
+  margin-bottom: 10px;
+}
+
+.process__step-desc {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+  .process__line {
+    display: none;
+  }
+
+  .process__step {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,17 @@
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.logo-svg {
+  display: block;
+  filter: drop-shadow(0 0 12px rgba(41, 151, 255, 0.5));
+  transition: filter 0.3s ease;
+}
+
+.logo-wrap:hover .logo-svg {
+  filter: drop-shadow(0 0 20px rgba(41, 151, 255, 0.75));
+}

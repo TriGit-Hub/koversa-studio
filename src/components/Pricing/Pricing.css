@@ -1,0 +1,209 @@
+@property --border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.pricing {
+  padding: 120px 24px;
+}
+
+.pricing__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pricing__header {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.pricing__eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.pricing__title {
+  font-size: clamp(36px, 4.5vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  color: var(--white);
+  margin-bottom: 20px;
+}
+
+.pricing__sub {
+  font-size: 17px;
+  color: var(--gray);
+  max-width: 440px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+/* Card base */
+.pricing__card {
+  background: var(--card-bg);
+  border: 1px solid var(--gray-border);
+  border-radius: 24px;
+  padding: 36px 32px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Featured card — animated gradient border */
+.pricing__card--featured {
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    conic-gradient(
+      from var(--border-angle),
+      rgba(41, 151, 255, 0.55),
+      rgba(167, 139, 250, 0.55),
+      rgba(41, 151, 255, 0.55)
+    )
+    border-box;
+  border: 1px solid transparent;
+  animation: border-spin 4s linear infinite;
+  box-shadow: 0 0 40px rgba(41, 151, 255, 0.1), 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes border-spin {
+  to { --border-angle: 360deg; }
+}
+
+.pricing__badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--blue-dim);
+  border: 1px solid rgba(41, 151, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 12px;
+  letter-spacing: 0.02em;
+}
+
+.pricing__plan-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gray);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.pricing__price {
+  font-size: 52px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.pricing__price-note {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--gray);
+  letter-spacing: 0;
+}
+
+.pricing__desc {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.pricing__divider {
+  height: 1px;
+  background: var(--gray-border);
+  margin-bottom: 24px;
+}
+
+.pricing__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  margin-bottom: 32px;
+}
+
+.pricing__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--white);
+  line-height: 1.5;
+}
+
+.pricing__check {
+  color: var(--blue);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.pricing__cta {
+  display: block;
+  text-align: center;
+  padding: 14px 24px;
+  border-radius: 40px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease, background 0.2s ease;
+  margin-top: auto;
+}
+
+.pricing__cta--primary {
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 0 30px rgba(41, 151, 255, 0.35);
+}
+
+.pricing__cta--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 50px rgba(41, 151, 255, 0.55);
+}
+
+.pricing__cta--ghost {
+  border: 1px solid var(--gray-border);
+  color: var(--white);
+}
+
+.pricing__cta--ghost:hover {
+  background: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.18);
+  transform: translateY(-2px);
+}
+
+.pricing__note {
+  text-align: center;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+@media (max-width: 700px) {
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
